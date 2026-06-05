@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShawarmaLicious Street Food</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">ShawarmaLicious</div>
+      <button class="mobile-btn" id="mobileBtn">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#order">Order</a>
+        <a href="#about">About</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <section id="home" class="hero">
+    <div class="hero-container">
+      <div class="hero-text">
+        <h1>ShawarmaLicious<br><span>Street Food</span></h1>
+        <p>Fresh • Delicious • Affordable</p>
+        <div class="hero-buttons">
+          <a href="#order" class="btn primary">Order Now</a>
+          <a href="#menu" class="btn secondary">View Menu</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1529006557810-274b9b2fc783?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080" alt="Delicious Shawarma" />
+      </div>
+    </div>
+  </section>
+
+  <section id="menu" class="section">
+    <div class="container">
+      <div class="section-heading">
+        <h2>Our Menu</h2>
+        <p>Handcrafted with love and fresh ingredients</p>
+      </div>
+      <div class="menu-grid" id="menuGrid"></div>
+    </div>
+  </section>
+
+  <section id="order" class="section orange-bg">
+    <div class="order-container">
+      <div class="section-heading">
+        <h2>Your Order</h2>
+        <p>Review and complete your order</p>
+      </div>
+      <div class="order-card">
+        <h3>🛒 Order Summary</h3>
+        <div id="orderItems" class="order-items">
+          <p class="empty-order">Your order is empty. Add some delicious items from the menu!</p>
+        </div>
+        <div class="order-footer">
+          <div class="total-row">
+            <span>Total Amount:</span>
+            <strong id="totalAmount">₱0</strong>
+          </div>
+          <label for="paymentMethod">Payment Method:</label>
+          <select id="paymentMethod">
+            <option>Cash</option>
+            <option>GCash</option>
+            <option>Card</option>
+          </select>
+          <button class="place-order" id="placeOrderBtn">Place Order</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="small-container">
+      <div class="section-heading">
+        <h2>About Us</h2>
+        <p>ShawarmaLicious serves fresh, affordable, and flavorful shawarma wraps and refreshing drinks. We take pride in using only the finest ingredients to create authentic street food experiences that keep our customers coming back for more.</p>
+      </div>
+      <div class="about-grid">
+        <div class="info-box">
+          <h3>What to Expect</h3>
+          <ul>
+            <li>✓ Fresh ingredients sourced daily</li>
+            <li>✓ Affordable prices for students and families</li>
+            <li>✓ Friendly and fast service</li>
+            <li>✓ Delicious flavors in every bite</li>
+          </ul>
+        </div>
+        <div class="info-box">
+          <h3>Our Promise</h3>
+          <p>Every shawarma is made to order with care and attention to detail. We believe in serving food that not only tastes amazing but also provides great value for your money. Your satisfaction is our priority!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="section orange-bg">
+    <div class="container">
+      <div class="section-heading">
+        <h2>Customer Reviews</h2>
+        <p>See what our happy customers are saying</p>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card"><div class="stars">★★★★★</div><p>“The Chicken Shawarma is amazing!”</p><strong>Maria G.</strong></div>
+        <div class="review-card"><div class="stars">★★★★★</div><p>“The Sisig Shawarma is my favorite.”</p><strong>John R.</strong></div>
+        <div class="review-card"><div class="stars">★★★★★</div><p>“Affordable and delicious.”</p><strong>Angela T.</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="small-container">
+      <div class="section-heading">
+        <h2>Contact Us</h2>
+        <p>We'd love to hear from you</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-list">
+          <p><strong>📞 Phone Number</strong><br>+63 917 123 4567</p>
+          <p><strong>✉️ Email Address</strong><br>hello@shawarmalicious.ph</p>
+          <p><strong>📘 Facebook</strong><br>@ShawarmaLiciousPH</p>
+          <p><strong>📍 Location</strong><br>123 University Avenue, Quezon City, Metro Manila</p>
+        </div>
+        <div class="info-box">
+          <h3>Business Hours</h3>
+          <p><span>Monday - Friday:</span> <strong>10:00 AM - 9:00 PM</strong></p>
+          <p><span>Saturday - Sunday:</span> <strong>11:00 AM - 10:00 PM</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 ShawarmaLicious Street Food | Serving Happiness One Wrap at a Time 🌯</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
